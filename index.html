@@ -1,119 +1,90 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Glencoe Track & Field</title>
-  <link rel="stylesheet" href="/assets/style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Meet schedules, registration and team resources for Glencoe High School Track &amp; Field in Hillsboro, Oregon.">
+  <title>Glencoe Track &amp; Field</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .home-wrap { max-width: 1120px; padding-inline: clamp(18px, 5vw, 44px); }
+    .site-header { position: static; }
+    .header-inner { min-height: 66px; }
+    .brand { letter-spacing: .04em; }
+    .brand img { height: 36px; }
+    .home-hero { position: relative; overflow: hidden; padding: clamp(46px, 10vw, 105px) 0; border-bottom: 1px solid var(--border); background: radial-gradient(ellipse at 105% 15%, #641125 0, #261018 39%, #100d10 72%); }
+    .home-hero::after { content: ""; position: absolute; inset: -35% -25% -45% 49%; transform: rotate(-22deg); pointer-events: none; background: repeating-linear-gradient(90deg, transparent 0 66px, #ffb1bf1c 67px 68px); }
+    .home-hero > .wrap { position: relative; z-index: 1; }
+    .eyebrow { margin: 0 0 12px; color: #ffb8c5; text-transform: uppercase; font-size: .76rem; font-weight: 800; letter-spacing: .15em; }
+    .home-hero h1 { margin: 0; font-size: clamp(2.7rem, 8vw, 6.3rem); line-height: .99; letter-spacing: -.045em; }
+    .home-hero h1 span { display: block; }
+    .hero-copy { max-width: 36rem; margin: 20px 0 25px; color: #f2dfe3; font-size: clamp(1rem, 2.4vw, 1.2rem); }
+    .home-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .home-actions .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 20px; border-radius: 9px; font-weight: 750; }
+    .home-actions .btn:not(.primary) { border-color: #d58897; background: #1a0e13; }
+    .home-actions .btn:hover { box-shadow: inset 0 0 0 2px #cd8594; }
+    .home-body { padding-block: clamp(30px, 6vw, 60px); }
+    .home-body h2 { margin: 0 0 12px; font-size: clamp(1.4rem, 4vw, 2rem); letter-spacing: -.02em; }
+    .home-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .home-panel { border: 1px solid var(--border); border-radius: 14px; background: #151316; padding: 18px 20px; }
+    .home-panel h3 { margin: 0 0 4px; font-size: 1.13rem; }
+    .home-panel p { margin: 0 0 8px; color: var(--muted); }
+    .home-link { display: inline-flex; min-height: 44px; align-items: center; color: #ffb8c5; text-decoration: underline; text-underline-offset: .2em; font-weight: 700; }
+    .home-link:hover { color: #fff; }
+    .site-footer p { margin: 0; }
+    a:focus-visible { outline: 3px solid #ffb8c5; outline-offset: 4px; }
+    .skip { position: absolute; left: 14px; top: 12px; transform: translateY(-200%); z-index: 60; background: #fff; color: #111; padding: 8px 14px; }
+    .skip:focus { transform: none; }
+    @media (max-width: 540px) {
+      .home-grid { grid-template-columns: 1fr; }
+      .home-actions { display: grid; grid-template-columns: 1fr; }
+      .home-hero::after { left: 64%; }
+    }
+  </style>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="wrap header-inner">
-      <!-- Logo only (no nav links) -->
-      <a class="brand" href="/" aria-label="Glencoe Track & Field Home">
-        <img src="/assets/logo.png" alt="Glencoe Track & Field" />
+    <div class="wrap header-inner home-wrap">
+      <a class="brand" href="/">
+        <img src="/assets/logo.png" alt="">
+        <span>Glencoe Track &amp; Field</span>
       </a>
     </div>
   </header>
-
-  <main>
-    <!-- Hero -->
-    <section class="hero">
-      <div class="wrap hero-inner">
-        <h1>Glencoe Track &amp; Field</h1>
-        <p class="sub">
-          A team for every athlete — sprints, distance, jumps, throws, relays.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn"
-             href="https://www.athletic.net/team/218/track-and-field-outdoor/2026"
-             target="_blank"
-             rel="noopener">
-            Athletic.net
-          </a>
-
-          <a class="btn"
-             href="/docs/Meet_Schedule_2026.pdf"
-             target="_blank"
-             rel="noopener">
-            T &amp; F Calendar
-          </a>
+  <main id="main">
+    <section class="home-hero" aria-labelledby="page-title">
+      <div class="wrap home-wrap">
+        <p class="eyebrow">Glencoe High School · 2027 Outdoor Season</p>
+        <h1 id="page-title">Glencoe <span>Track &amp; Field</span></h1>
+        <p class="hero-copy">A team for every athlete: sprints, distance, jumps, throws and relays.</p>
+        <div class="home-actions">
+          <a class="btn primary" href="https://www.athletic.net/team/218/track-and-field-outdoor/2027">2027 meet schedule &amp; results</a>
+          <a class="btn" href="https://glencoe.hsd.k12.or.us/athletics/about-ghs-athletics/new-registration">Register for track &amp; field</a>
         </div>
       </div>
     </section>
-
-    <!-- Quick Links -->
-    <section class="wrap card">
-      <h2>Quick Links</h2>
-
-      <!-- Centered 2-column tile grid -->
-      <div class="link-grid link-grid-centered">
-        <a class="tile"
-           href="https://schools.snap.app/glencoehs"
-           target="_blank"
-           rel="noopener">
-          Sign Up for 2026 Track Season
-        </a>
-
-        <a class="tile"
-           href="/docs/Winter_Training_Information.pdf"
-           target="_blank"
-           rel="noopener">
-          Winter Training Information
-        </a>
-
-        <a class="tile"
-           href="/docs/Glencoe_Team_Standards.pdf"
-           target="_blank"
-           rel="noopener">
-          Glencoe Team Standards
-        </a>
-
-        <a class="tile"
-           href="/docs/2026 Glencoe Track & Field Team Agreement.pdf"
-           target="_blank"
-           rel="noopener">
-          Rules and Expectations
-        </a>
-
-        <a class="tile"
-           href="/docs/Boys_Top_10.pdf"
-           target="_blank"
-           rel="noopener">
-          Boys Top 10
-        </a>
-
-        <a class="tile"
-           href="/docs/Girls_Top_10.pdf"
-           target="_blank"
-           rel="noopener">
-          Girls Top 10
-        </a>
+    <section class="wrap home-wrap home-body" aria-labelledby="resources-title">
+      <h2 id="resources-title">Team resources</h2>
+      <div class="home-grid">
+        <article class="home-panel">
+          <h3>Questions about track?</h3>
+          <p>Contact Glencoe Athletics for help with the program or registration.</p>
+          <a class="home-link" href="https://glencoe.hsd.k12.or.us/athletics/about-ghs-athletics/contact-us">Glencoe Athletics contact</a>
+        </article>
+        <article class="home-panel">
+          <h3>2026 season archive</h3>
+          <p>Last season’s documents are available for reference.</p>
+          <div><a class="home-link" href="/docs/2026%20Glencoe%20Track%20%26%20Field%20Team%20Agreement.pdf">2026 team agreement (PDF)</a></div>
+          <div><a class="home-link" href="/docs/Meet_Schedule_2026.pdf">2026 meet schedule (PDF)</a></div>
+        </article>
       </div>
-
-      <p class="note">
-        This site hosts team documents and announcements. Athletic.net is used for official meet entries and results.
-      </p>
     </section>
   </main>
-
-  <!-- Footer -->
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <div>
-        <div class="footer-title">Contact</div>
-        <div>
-          <a href="mailto:TRACK_COACH_EMAIL@school.org">
-            Contact Track Coach
-          </a>
-        </div>
-      </div>
-
-      <div>
-        <div class="footer-title">Glencoe High School</div>
-        <div>Hillsboro, Oregon</div>
-      </div>
+    <div class="wrap home-wrap">
+      <div class="footer-title">Glencoe High School</div>
+      <p>Hillsboro, Oregon</p>
     </div>
   </footer>
 </body>
