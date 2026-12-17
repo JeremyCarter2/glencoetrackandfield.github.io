@@ -10,6 +10,8 @@
     .home-wrap { max-width: 1120px; padding-inline: clamp(18px, 5vw, 44px); }
     .site-header { position: static; }
     .header-inner { min-height: 66px; }
+    .coaches-nav { display:inline-flex; align-items:center; min-height:44px; padding: 6px 10px; color:#ffb8c5; font-weight:750; border-radius:8px; }
+    .coaches-nav:hover, .coaches-nav[aria-current] { background:#351723; color:#fff; }
     .brand { letter-spacing: .04em; }
     .brand img { height: 36px; }
     .home-hero { position: relative; overflow: hidden; padding: clamp(46px, 10vw, 105px) 0; border-bottom: 1px solid var(--border); background: radial-gradient(ellipse at 105% 15%, #641125 0, #261018 39%, #100d10 72%); }
@@ -50,6 +52,7 @@
         <img src="/assets/logo.png" alt="">
         <span>Glencoe Track &amp; Field</span>
       </a>
+      <nav aria-label="Main navigation"><a class="coaches-nav" href="/coaches/">Coaches</a></nav>
     </div>
   </header>
   <main id="main">
